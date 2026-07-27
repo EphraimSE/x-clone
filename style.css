@@ -1,0 +1,13 @@
+.left {
+    background-color: blue;
+}
+.center {
+    background-color: gray;
+}
+.right {
+    background-color: green;
+}
+
+.logo img{
+    margin: 35px;
+}

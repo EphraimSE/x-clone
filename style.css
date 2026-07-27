@@ -1,13 +1,12 @@
-.left {
-    background-color: blue;
-}
-.center {
-    background-color: gray;
-}
-.right {
-    background-color: green;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+.side-buttons {
+    padding: 12px 15px;
+}
 .logo img{
-    margin: 35px;
+    padding: 35px;
 }

@@ -3,21 +3,11 @@
     padding: 0;
     box-sizing: border-box;
 }
-
-header {
-    border-right: 1px solid #eef3f4;
-}
-
-.feeds {
-    border-right: 1px solid #eef3f4;
-}
-
 aside {
     padding-left: 27px;
-     width: 20vw;
-     float: left;
-
-     position: fixed;
+    width: 20vw;
+    float: left;
+    position: fixed;
 }
 /* Styling sibar menu items */
 aside .side-buttons{
@@ -29,7 +19,6 @@ aside .side-buttons{
 aside .side-buttons .sidebar-icon{
     font-size: 30px;
 }
-
 .side-buttons {
     font-size: 22px;
     padding: 22px 30px;
@@ -37,7 +26,6 @@ aside .side-buttons .sidebar-icon{
 }
 
 aside .side-buttons .sidebar-text{
-    
     margin-left: 15px;
 }
 
@@ -47,6 +35,34 @@ aside .side-buttons .sidebar-text{
     background-color: #0d1419;
 }
 
+/* Styling for profile mini card */
+.profile-details .avatar{
+    margin: 12px;
+}
+
+.profile-details {
+    display: flex;
+    margin-top:20px;
+}
+
+.handle-info {
+    padding-top: 5px;
+}
+
+
+.avatar img {
+    border-radius: 50%;
+    height: 36px;
+    width: 36px;
+}
 .logo img{
     padding: 25px;
+}
+
+.profile-details .handle-info .profile-name {
+    font-weight: bold;
+}
+
+.profile-details .handle-info .profile-handle {
+    color:#a1adb4;
 }

@@ -15,7 +15,7 @@
 <body>
     <div class="container-fluid">
         <div class="row">
-            <div class="col-3 side-bar">
+            <div class="col-3 side-bar border-end ">
                 <header>    
                     <!-- logo-->
                     <div class="logo">
@@ -85,15 +85,35 @@
                     </aside>
                 </header>
             </div>
-            <div class="col-6 feeds">
+            <div class="col-5 feeds">
+                <nav class="navbar timeline-menu" role="navigation">
+                    <a class="navbar-brand" href="#">For you</a>
+                    <a class="navbar-brand" href="#">Following</a>
+                </nav>
+                
                 <main>
-                    <div class="container-fluid">
-                        Main
+                    <!-- Tweet input box -->
+                    <div class="tweet-area">
+                        <div class="profile-details">
+                            <div class="d-flex"> <!-- in-line-->
+                                <div class="avatar">
+                                <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
+                                alt="Handler profile picture">
+                            </div>
+                            <textarea class="tweet-message form-control mb-3"
+                            placeholder="What's happenig?" id=""></textarea>
+                        </div>
                     </div>
+                    
                 </main>
             </div>
             <div class="col-3 notifications">
                 Right
+                <p>navbar-brand
+                    navbar-brand
+                    navbar-brand
+
+                </p>
             </div>
         </div>
     </div>

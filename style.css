@@ -8,6 +8,7 @@ aside {
     width: 20vw;
     float: left;
     position: fixed;
+    
 }
 /* Styling sibar menu items */
 aside .side-buttons{
@@ -55,14 +56,32 @@ aside .side-buttons .sidebar-text{
     height: 36px;
     width: 36px;
 }
+/* Styling for brand*/
 .logo img{
     padding: 25px;
 }
+/* Styling for timeline feeds menu*/
 
+main{
+    border-top: 1px solid #a1adb4;  
+}
+.navbar {
+    display:inline-block;
+}
+/* Styling for timelime nav items*/
+.navbar .navbar-brand{
+  margin-right: 20px;
+  font-size: 15px;
+}
+/* Styling for profile mini card*/
 .profile-details .handle-info .profile-name {
     font-weight: bold;
 }
 
+.feeds {
+    border-right: 1px solid #a1adb4;
+}
+/* Styling for profile mini card detail*/
 .profile-details .handle-info .profile-handle {
     color:#a1adb4;
 }

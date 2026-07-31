@@ -12,7 +12,7 @@ aside {
 }
 /* Styling sibar menu items */
 aside .side-buttons{
-    padding: 3px 5px 10px;
+    padding: 8px 5px 10px;
     display: flex;
     align-items: center;
 }
@@ -45,11 +45,32 @@ aside .side-buttons .sidebar-text{
     display: flex;
     margin-top:20px;
 }
+/* Styling for tweet input box */
+.tweet-message {
+    margin-bottom: 10px;
+    border: none;
+    resize: none;
+}
+/* Arrange footer items horizontal */
+.tweet-box-footer {
+    display: flex;
+    align-items: center;
+}
+/* Styling for tweet action icons */
+.tweet-box-footer .tweet-icon {
+   margin-right: 10px;
+   color: #7a9bab;
+}
 
 .handle-info {
     padding-top: 5px;
 }
-
+/* Styling for main tweet button */
+.post-btn {
+    border-radius: 55px;
+    background-color: #c3c4c6;
+    border: none;
+}
 
 .avatar img {
     border-radius: 50%;
@@ -61,7 +82,6 @@ aside .side-buttons .sidebar-text{
     padding: 25px;
 }
 /* Styling for timeline feeds menu*/
-
 main{
     border-top: 1px solid #a1adb4;  
 }
@@ -84,4 +104,8 @@ main{
 /* Styling for profile mini card detail*/
 .profile-details .handle-info .profile-handle {
     color:#a1adb4;
+}
+
+.tweet-area .profile-details{
+    display:flex;
 }

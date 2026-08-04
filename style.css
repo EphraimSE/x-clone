@@ -4,10 +4,10 @@
     box-sizing: border-box;
 }
 aside {
-    padding-left: 40px;
+    
     width: 20vw;
     float: left;
-    position: fixed;
+    
     
 }
 /* Styling sibar menu items */
@@ -84,8 +84,12 @@ aside .side-buttons .sidebar-text{
     width: 36px;
 }
 /* Styling for brand*/
-.logo img{
+.logo img  {
     padding: 50px 15px 20px 40px;
+}
+
+.sidebar-nav .side-buttons{
+    padding-left: 40px;
 }
 /* Styling for timeline feeds menu
 main{
@@ -107,7 +111,7 @@ main{
 }
 /* Styling for Sidebar*/
 .sidebar {
-    margin:-30px;
+    
 }
 /*
 .feeds {

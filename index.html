@@ -15,14 +15,16 @@
 <body>
     <div class="container-fluid">
         <div class="row">
-            <div class="col-3 sidebar border-end">
+            <div class="col-3 border-end h-100 position-fixed sidebar">
+                <div class=" ">
                 <!-- logo-->
-                <div class="logo">
-                    <img src="./resources/logo.svg" alt="Logo" />
-                </div>
+                
                 <!-- Sidebar navigation -->
                 <aside>
-                    <ul class="nav flex-column">
+                    <div class="logo">
+                        <img src="./resources/logo.svg" alt="Logo" />
+                    </div>
+                    <ul class="nav flex-column sidebar-nav">
                         <li class="nav-item side-buttons">
                             <span class="material-symbols-outlined sidebar-icon">
                                 Home
@@ -75,68 +77,61 @@
                         </li>            
                     </ul>
                 </aside>
-            </div>
-            <div class="col-6 timeline-feeds">
-                <div class="border-bottom p-3">
-                    Home
+
                 </div>
-                <div class="col-4 feeds border-end">
-                    
-                    <!-- Tweet input box -->
-                    <div class="tweet-area">
-                        <div class="profile-details">
-                            <div class="d-flex"> <!-- in-line-->
-                                <div class="avatar">
-                                    <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
-                                    alt="Handler profile picture">
-                                </div>
-                                <div class="">
-                                    <textarea class="tweet-message form-control"
-                                    placeholder="What's happening?" id=""></textarea>
-                                    <!-- tweet area footer buttons-->
-                                    <div class="tweet-box-footer">
-                                        <div>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                photo
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                gif_box
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                add_2
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                steppers
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                sentiment_satisfied
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                calendar_clock
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                location_on
-                                            </span>
-                                            <span class="material-symbols-outlined tweet-icon">
-                                                flag_2
-                                            </span>
-                                        </div>
-                                        <button class="btn btn-primary post-btn">Post</button>
+            </div>
+            <div class="col-6 border-end position-fixed h-100  offset-3 timeline-feeds">
+                <div class="border-bottom p-3">
+                    For you Following 
+                </div>
+
+                <!-- Tweet input box -->
+                <div class="tweet-area">
+                    <div class="profile-details">
+                        <div class="d-flex"> <!-- in-line-->
+                            <div class="avatar">
+                                <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
+                                alt="Handler profile picture">
+                            </div>
+                            <div class="">
+                                <textarea class="tweet-message form-control"
+                                placeholder="What's happening?" id=""></textarea>
+                                <!-- tweet area footer buttons-->
+                                <div class="tweet-box-footer">
+                                    <div>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            photo
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            gif_box
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            add_2
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            steppers
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            sentiment_satisfied
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            calendar_clock
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            location_on
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            flag_2
+                                        </span>
                                     </div>
+                                    <button class="btn btn-primary post-btn">Post</button>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-6 notifications">
-                    Search
-                    Notifications
-                </div>
-                    </div>
-                </main> 
             </div>
-            
-        </div>
+        </div> 
 
           
     </div>

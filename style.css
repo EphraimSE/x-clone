@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 aside {
-    padding-left: 27px;
+    padding-left: 40px;
     width: 20vw;
     float: left;
     position: fixed;
@@ -16,20 +16,26 @@ aside .side-buttons{
     display: flex;
     align-items: center;
 }
-
+/* Syle sidebar icons */
 aside .side-buttons .sidebar-icon{
     font-size: 30px;
 }
+/* Syle sidebar menu items */
 .side-buttons {
     font-size: 22px;
-    padding: 22px 30px;
+    padding: 5px 30px;
     cursor: pointer;
 }
-
+/* Syle sidebar menu items */
 aside .side-buttons .sidebar-text{
     margin-left: 15px;
 }
 
+
+.timeline-feeds {
+
+}
+/*Style the post button */
 .post-button {
     border-radius: 50px;
     padding:15px 90px;
@@ -79,12 +85,14 @@ aside .side-buttons .sidebar-text{
 }
 /* Styling for brand*/
 .logo img{
-    padding: 25px;
+    padding: 50px 15px 20px 40px;
 }
-/* Styling for timeline feeds menu*/
+/* Styling for timeline feeds menu
 main{
     border-top: 1px solid #a1adb4;  
 }
+
+*/
 .navbar {
     display:inline-block;
 }
@@ -97,10 +105,16 @@ main{
 .profile-details .handle-info .profile-name {
     font-weight: bold;
 }
-
+/* Styling for Sidebar*/
+.sidebar {
+    margin:-30px;
+}
+/*
 .feeds {
     border-right: 1px solid #a1adb4;
 }
+*/
+
 /* Styling for profile mini card detail*/
 .profile-details .handle-info .profile-handle {
     color:#a1adb4;

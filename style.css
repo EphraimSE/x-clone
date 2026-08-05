@@ -53,13 +53,14 @@ aside .side-buttons .sidebar-text{
 }
 /* Styling for tweet input box */
 .tweet-message {
-    margin-top: 20px;
+    margin-top: 5px;
     border: none;
     resize: none;
 }
 .tweet-area {
     padding-bottom: 10px;
     border-bottom: 1px solid #eef3f4;
+    font-size: 20px;
 }
 
 .tweet-box-footer .post-btn{
@@ -74,7 +75,7 @@ aside .side-buttons .sidebar-text{
 }
 /* Styling for tweet action icons */
 .tweet-box-footer .tweet-icon {
-   margin-right: 10px;
+   margin-right: 0.5vw;
    color: #7a9bab;
 }
 
@@ -154,12 +155,13 @@ aside .post-aside-btn{
     padding-left: 10px;
 }
 
-.tweet .tweet-more {
-    margin-left: 22vw;
-}
 /* Styling to space out the actual tweet */
 .tweet {
-    padding: 10px 0  10px;
+    padding: 10px 0 10px;
+}
+
+.timeline-feeds {
+    overflow: scroll;
 }
  .timeline-category span{
     padding-right: 25px;
@@ -175,4 +177,15 @@ aside .post-aside-btn{
 .sidebar-text {
     text-decoration: none;
     color:#0d1419;
+}
+
+/* Styling for notifications search input bot */
+.notifications .search-box {
+    border-radius: 25px;
+    border: 1px solid #c3c4c6;
+    background-color: white;
+    margin:10px;
+    padding:10px;
+    width:80%;  
+
 }

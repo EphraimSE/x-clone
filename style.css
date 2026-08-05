@@ -126,7 +126,14 @@ aside .post-aside-btn{
     width: 80%;
     border: none;
 }
+.sidebar .profile-avatar {
+    padding: 35px;
 
+}
+.sidebar .profile-avatar img {
+    border-radius: 40px;
+    width: 15%;
+}   
 /* Styling for profile mini card detail*/
 .profile-details .handle-info .profile-handle {
     color:#a1adb4;

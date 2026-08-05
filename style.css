@@ -138,7 +138,18 @@ aside .post-aside-btn{
 .profile-details .handle-info .profile-handle {
     color:#a1adb4;
 }
-
 .tweet-area .profile-details{
     display:flex;
+}
+
+/* Styling for the actual tweet */
+.tweet .twitter-user {
+    margin: 0 10px;
+} 
+.tweet .twitter-user-handle {
+    color:#5e747f;
+} 
+
+.tweet .tweet-text {
+    padding-left: 10px;
 }

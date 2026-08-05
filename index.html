@@ -16,131 +16,146 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-3 border-end h-100 position-fixed sidebar">
-                <div class=" ">
+                <!-- Sidebar navigation -->
+                <aside>
                     <!-- logo-->
-                    
-                    <!-- Sidebar navigation -->
-                    <aside>
-                        <div class="logo">
-                            <img src="./resources/logo.svg" alt="Logo" />
-                        </div>
-                        <ul class="nav flex-column sidebar-nav">
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    Home
-                                </span>
-                                <a class="sidebar-text" href="#">Home</a>
-                            </li>
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    search
-                                </span>
-                                <a class="sidebar-text" href="#">Explore</a>
-                            </li>
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    notifications
-                                </span>
-                                <a class="sidebar-text" href="#">Notifications</a>
-                            </li>
-
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    chat
-                                </span>
-                                <a class="sidebar-text" href="#">Chat</a>
-                            </li>
-                            <li class="nav-item side-buttons">
-                                <img class="" src="./resources/grok.svg">
-                                <a class="sidebar-text" href="#">Grok</a>
-                            </li>
-
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    verified
-                                </span>
-                                <a class="sidebar-text" href="#">Premium</a>
-                            </li>
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    person
-                                </span>
-                                <a class="sidebar-text" href="#">Profile</a>
-                            </li>
-                            <li class="nav-item side-buttons">
-                                <span class="material-symbols-outlined sidebar-icon">
-                                    pending
-                                </span>
-                                <a class="sidebar-text" href="#">More</a>
-                            </li>  
-                                
-                        </ul>
-                        <!-- Post button -->
-                        <button class="btn btn-dark post-aside-btn">Post</button>
-                        
-                    </aside>
-                    <div class="profile-avatar">
-                        <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
-                        alt="Handler profile picture">
-                        <span class="profile-name">Ephraim Seoke</span>
-                        <span class="profile-handler">@ephraimseoke</span>
+                    <div class="logo">
+                        <img src="./resources/logo.svg" alt="Logo" />
                     </div>
-                </div>
-        </div>
-        <div class="col-6 border-end position-fixed h-100  offset-3 timeline-feeds">
-            <div class="border-bottom p-3">
-                Tabs: For you Following 
-            </div>
+                    <ul class="nav flex-column sidebar-nav">
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                Home
+                            </span>
+                            <a class="sidebar-text" href="#">Home</a>
+                        </li>
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                search
+                            </span>
+                            <a class="sidebar-text" href="#">Explore</a>
+                        </li>
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                notifications
+                            </span>
+                            <a class="sidebar-text" href="#">Notifications</a>
+                        </li>
 
-            <!-- Tweet input box -->
-            <div class="tweet-area">
-                <div class="profile-details">
-                    <div class="d-flex"> <!-- in-line-->
-                        <div class="avatar">
-                            <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
-                            alt="Handler profile picture">
-                        </div>
-                        <div class="tweet">
-                            <textarea class="tweet-message"
-                            placeholder="What's happening?" id=""></textarea>
-                            <!-- tweet area footer buttons-->
-                            <div class="tweet-box-footer">
-                                <div>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        photo
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        gif_box
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        add_2
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        steppers
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        sentiment_satisfied
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        calendar_clock
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        location_on
-                                    </span>
-                                    <span class="material-symbols-outlined tweet-icon">
-                                        flag_2
-                                    </span>
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                chat
+                            </span>
+                            <a class="sidebar-text" href="#">Chat</a>
+                        </li>
+                        <li class="nav-item side-buttons">
+                            <img class="" src="./resources/grok.svg">
+                            <a class="sidebar-text" href="#">Grok</a>
+                        </li>
+
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                verified
+                            </span>
+                            <a class="sidebar-text" href="#">Premium</a>
+                        </li>
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                person
+                            </span>
+                            <a class="sidebar-text" href="#">Profile</a>
+                        </li>
+                        <li class="nav-item side-buttons">
+                            <span class="material-symbols-outlined sidebar-icon">
+                                pending
+                            </span>
+                            <a class="sidebar-text" href="#">More</a>
+                        </li>  
+                            
+                    </ul>
+                    <!-- Post button -->
+                    <button class="btn btn-dark post-aside-btn">Post</button>
+                    
+                </aside>
+                <div class="profile-avatar">
+                    <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
+                    alt="Handler profile picture">
+                    <span class="profile-name">Ephraim Seoke</span>
+                    <span class="profile-handler">@ephraimseoke</span>
+                </div>
+
+            </div>
+            <div class="col-6 border-end position-fixed h-100  offset-3 timeline-feeds">
+                <div class="border-bottom p-3">
+                    Tabs: For you Following 
+                </div>
+
+                <!-- Tweet input box -->
+                <div class="tweet-area">
+                    <div class="profile-details">
+                        <div class="d-flex"> <!-- in-line-->
+                            <div class="avatar">
+                                <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
+                                alt="Handler profile picture">
+                            </div>
+                            <div class="tweet">
+                                <textarea class="tweet-message"
+                                placeholder="What's happening?" id=""></textarea>
+                                <!-- tweet area footer buttons-->
+                                <div class="tweet-box-footer">
+                                    <div>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            photo
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            gif_box
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            add_2
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            steppers
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            sentiment_satisfied
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            calendar_clock
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            location_on
+                                        </span>
+                                        <span class="material-symbols-outlined tweet-icon">
+                                            flag_2
+                                        </span>
+                                    </div>
+                                    <button class="btn btn-primary post-btn">Post</button>
                                 </div>
-                                <button class="btn btn-primary post-btn">Post</button>
                             </div>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-        </div> 
+                <!--tweet component-->
+                <div class="tweet border-bottom p-3">
+                    <div class="d-flex">
+                        <img src="./resources/user.png" alt="" height="40" width="40">
+                        <div>
+                            <div class="d-flex align-items-center mb-1">
+                                <span class="twitter-user fw-bold">Martin Iveness</span>
+                                <span class="twitter-user-handle">@martinivness . 21h</span>
+                            </div>
+                            <p class="tweet-text">Developing haskel component for Twitter X #Fun@codingit #webDev
+                                Let us get started coding all the required components
+                            </p>
+                            <div class="tweet-actions">
 
-          
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div> 
     </div>
     <!-- Bootstrap Jvascript-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

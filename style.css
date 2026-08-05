@@ -49,14 +49,24 @@ aside .side-buttons .sidebar-text{
 
 .profile-details {
     display: flex;
-    margin-top:20px;
+    margin-top:10px;
 }
 /* Styling for tweet input box */
 .tweet-message {
-    margin-bottom: 10px;
+    margin-top: 20px;
     border: none;
     resize: none;
 }
+.tweet-area {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eef3f4;
+}
+
+.tweet-box-footer .post-btn{
+    margin-left: 16vw;
+    width:70px;
+}
+
 /* Arrange footer items horizontal */
 .tweet-box-footer {
     display: flex;
@@ -77,7 +87,6 @@ aside .side-buttons .sidebar-text{
     background-color: #c3c4c6;
     border: none;
 }
-
 .avatar img {
     border-radius: 50%;
     height: 36px;
@@ -85,7 +94,7 @@ aside .side-buttons .sidebar-text{
 }
 /* Styling for brand*/
 .logo img  {
-    padding: 50px 15px 20px 40px;
+    padding: 15px 15px 20px 40px;
 }
 
 .sidebar-nav .side-buttons{
@@ -110,14 +119,13 @@ main{
     font-weight: bold;
 }
 /* Styling for Sidebar*/
-.sidebar {
-    
+aside .post-aside-btn{
+    margin: 20px 30px;
+    padding: 15px;
+    border-radius: 55px;
+    width: 80%;
+    border: none;
 }
-/*
-.feeds {
-    border-right: 1px solid #a1adb4;
-}
-*/
 
 /* Styling for profile mini card detail*/
 .profile-details .handle-info .profile-handle {

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Twitter/X Landing Page</title>
+    <title>Home / X</title>
 
     <!-- Add Bootstrap 5 framework -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
@@ -61,28 +61,30 @@
                             </span>
                             <a class="sidebar-text" href="#">Premium</a>
                         </li>
-                    
                         <li class="nav-item side-buttons">
                             <span class="material-symbols-outlined sidebar-icon">
                                 person
                             </span>
                             <a class="sidebar-text" href="#">Profile</a>
                         </li>
-
                         <li class="nav-item side-buttons">
                             <span class="material-symbols-outlined sidebar-icon">
-                                more_horiz
+                                pending
                             </span>
                             <a class="sidebar-text" href="#">More</a>
-                        </li>            
+                        </li>  
+                               
                     </ul>
+                    <!-- Post button -->
+                    <button class="btn btn-dark post-aside-btn">Post</button>
+                    
                 </aside>
 
                 </div>
             </div>
             <div class="col-6 border-end position-fixed h-100  offset-3 timeline-feeds">
                 <div class="border-bottom p-3">
-                    For you Following 
+                    Tabs: For you Following 
                 </div>
 
                 <!-- Tweet input box -->
@@ -93,8 +95,8 @@
                                 <img src="https://yt3.ggpht.com/P2Ey1tJoDU5pTVRuoT7a1HZ_-dNCJB977U_STsHVhLT8DEdydgCk0f_uDYA4WFnpDpWrdZqvyVM=s68-c-k-c0x00ffffff-no-rj" 
                                 alt="Handler profile picture">
                             </div>
-                            <div class="">
-                                <textarea class="tweet-message form-control"
+                            <div class="tweet">
+                                <textarea class="tweet-message"
                                 placeholder="What's happening?" id=""></textarea>
                                 <!-- tweet area footer buttons-->
                                 <div class="tweet-box-footer">

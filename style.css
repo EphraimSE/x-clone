@@ -153,3 +153,26 @@ aside .post-aside-btn{
 .tweet .tweet-text {
     padding-left: 10px;
 }
+
+.tweet .tweet-more {
+    margin-left: 22vw;
+}
+/* Styling to space out the actual tweet */
+.tweet {
+    padding: 10px 0  10px;
+}
+ .timeline-category span{
+    padding-right: 25px;
+}
+/* Styling for the main tweet box actions */
+.tweet .tweet-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Remove default anchor tag rules on sidebar menu links */
+
+.sidebar-text {
+    text-decoration: none;
+    color:#0d1419;
+}

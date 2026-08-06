@@ -187,5 +187,24 @@ aside .post-aside-btn{
     margin:10px;
     padding:10px;
     width:80%;  
+}
+/* Styling for trending tweets section */
+.trending-tweets .trending-hashtags{
+    padding-top: 20px;
 
+}
+/* Styling for trending tweets box*/
+.trending-tweets {
+    width:80%;
+    border: 1px solid #c3c4c6;
+    margin: 10px 15px;
+    padding: 20px;
+    border-radius: 20px;
+}
+.trending-tweets a{
+    padding-top: 35px;
+}
+/* Styling for trending tweets header*/
+.trending-tweets h5{
+    font-weight: 800;
 }
